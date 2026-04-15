@@ -61,6 +61,20 @@ This applies all code transformations (Angular schematics, Nx workspace migratio
 rm -f migrations.json
 ```
 
+### 6. Commit the Hop
+
+After verification passes (Step 4), commit all changes from this hop:
+
+```bash
+git add -A
+git commit -m "chore: migrate nx <from-version> → <to-version> (hop <N>)"
+```
+
+This creates a checkpoint for each hop so you can:
+- See exactly what changed per hop in git history
+- Roll back to a specific hop if a later one fails
+- Review changes incrementally in PRs
+
 ## Known Issues Per Hop
 
 ### Nx 18.x → 18.3.5 (patch hop)

@@ -40,12 +40,12 @@ Review the changes. Key files that should have changed:
 - `.gitignore` / `.prettierignore` — workspace data directory changes
 - `src/**/*.ts` — Angular schematic migrations (standalone flags, API changes)
 
-### 5. Commit and Push
+### 5. Push
+
+Each hop was already committed in Step 3. Push all commits:
 
 ```bash
-git add -A
-git commit -m "chore: migrate nx <from-version> → <to-version>, angular <from-angular> → <to-angular>"
-git push -u origin migrate/nx-<target-version>
+git push -u origin <branch-name>
 ```
 
 ### 6. Create Pull Request
