@@ -1,0 +1,40 @@
+{
+  "repository": "",
+  "startedAt": "",
+  "status": "not-started",
+  "assessment": {
+    "currentNxVersion": "",
+    "currentAngularVersion": "",
+    "currentTypescriptVersion": "",
+    "nodeVersion": "",
+    "projectCount": 0,
+    "projectNames": [],
+    "buildStatus": "",
+    "testStatus": "",
+    "migrationPath": ""
+  },
+  "preMigration": {
+    "branch": "",
+    "baselineCommit": "",
+    "nodeVersion": "",
+    "status": ""
+  },
+  "hops": [],
+  "postMigration": {
+    "finalNxVersion": "",
+    "finalAngularVersion": "",
+    "finalTypescriptVersion": "",
+    "pr": "",
+    "status": ""
+  },
+  "completedAt": "",
+  "summary": {
+    "fromNx": "",
+    "toNx": "",
+    "fromAngular": "",
+    "toAngular": "",
+    "hopsCompleted": 0,
+    "manualFixesApplied": 0,
+    "totalIssuesEncountered": 0
+  }
+}
