@@ -33,7 +33,7 @@
   "skills": [
     { "id": "nx-migrate", "file": "skills/nx-migrate.md", "description": "How nx migrate works and common flags." },
     { "id": "troubleshooting", "file": "skills/troubleshooting.md", "description": "Common errors and their fixes." },
-    { "id": "module-federation", "file": "skills/module-federation.md", "description": "MFE-specific migration concerns." }
+    { "id": "single-spa", "file": "skills/single-spa.md", "description": "single-spa micro frontend migration concerns." }
   ],
   "knownIssues": [
     {
