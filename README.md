@@ -38,8 +38,9 @@ nx-migration-playbook/
 
 | Starting Version | Hops | Target |
 |-----------------|------|--------|
-| Nx 18 / Angular 17 | 18→18.3.5→19.8.14→20.8.4 | Nx 20 / Angular 19 |
-| Nx 17 / Angular 16 | 17→18.3.5→19.8.14→20.8.4 | Nx 20 / Angular 19 |
+| Nx 18 / Angular 17 | 18→18.3.5→19.8.14→20.8.4→21.3.12 | Nx 21 / Angular 20 |
+| Nx 17 / Angular 16 | 17→18.3.5→19.8.14→20.8.4→21.3.12 | Nx 21 / Angular 20 |
+| Nx 20 / Angular 19 | 20→21.3.12 | Nx 21 / Angular 20 |
 
 ## Tested On
 

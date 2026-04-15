@@ -100,6 +100,22 @@ This creates a checkpoint for each hop so you can:
 - Angular CLI updated through 19.0 → 19.1 → 19.2.
 - `@angular-eslint` prefer-standalone rule may be disabled.
 
+### Nx 20.8.4 → 21.3.12
+
+- Legacy cache (`useLegacyCache`) removed — Nx 21 uses the new cache only.
+- Angular 20: signal-based components, new control flow (`@if`, `@for`) is the default.
+- Angular 20 may migrate `NgModule`-based code toward standalone APIs.
+- TypeScript updated to 5.8+.
+- ESLint flat config may become the default.
+- Zone.js may become optional (zoneless change detection).
+- `jest-preset-angular` v15 removes `setup-jest` import. Must update `test-setup.ts` to use `setupZoneTestEnv()` from `jest-preset-angular/setup-env/zone`. The `globalThis.ngJest` pattern is also deprecated — pass options directly to `setupZoneTestEnv()`.
+- `moduleResolution` in `tsconfig.app.json` updated to `bundler`.
+- `continuous` option added to serve target in `project.json`.
+- Generator defaults added to `nx.json` to maintain previous Angular style guide behavior.
+- `.gitignore` updated with entries for `nx-rules.mdc` and `nx.instructions.md`.
+- Angular CLI updated through 20.0 → 20.1.
+- `control-flow-migration` runs automatically converting `*ngIf`/`*ngFor` to `@if`/`@for` block syntax.
+
 ## Output
 
 Update `migration-state.json` for each hop:

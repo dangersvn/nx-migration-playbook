@@ -101,6 +101,28 @@ Nx is configured to use the legacy cache. This cache will be removed in Nx 21.
 
 ---
 
+## Error: Cannot find module 'jest-preset-angular/setup-jest'
+
+**Symptom:**
+```
+Cannot find module 'jest-preset-angular/setup-jest' from 'src/test-setup.ts'
+```
+
+**Cause:** `jest-preset-angular` v15 (Nx 21 / Angular 20) removed the `setup-jest` entry point. The `globalThis.ngJest` pattern is also deprecated.
+
+**Fix:** Replace `src/test-setup.ts` contents with:
+
+```typescript
+import { setupZoneTestEnv } from 'jest-preset-angular/setup-env/zone';
+
+setupZoneTestEnv({
+  errorOnUnknownElements: true,
+  errorOnUnknownProperties: true,
+});
+```
+
+---
+
 ## General: Migration seems stuck or produces unexpected results
 
 1. Verify you're on the correct Node version: `node --version`
